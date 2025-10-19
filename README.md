@@ -21,7 +21,7 @@ My interests span **AI for social good**, **data analytics**, **agritech**, **fi
 ## Notable Project
 
 ### [GKash – Fintech for Financial Literacy](https://github.com/ykitsama/GKash)
-**1st Runners-Up, FutureProof Africa Hackathon 2025**
+**1st Runners-Up, GitlCode Hackathon Kenya 2025**
 
 Developed **GKash**, a dual-platform fintech app (App + USSD) that gamifies saving and investment learning, making financial literacy fun and accessible to all.
 
