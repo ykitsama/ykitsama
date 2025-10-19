@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ykitsama/ykitsama/main/banner.png" alt="Hi, I'm Samantha Mbila" width="100%">
+  <img src="Facebook Cover - Hi, I'm Samantha Mbila.png" alt="Hi, I'm Samantha Mbila" width="100%">
 </p>
 
 # Hi, I'm Samantha Mbila
