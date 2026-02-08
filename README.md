@@ -8,15 +8,15 @@
 **Biostatistics Student | Data Analyst | Tech Enthusiast**  
 Jomo Kenyatta University of Agriculture and Technology (JKUAT), Kenya  
 
----
+
 
 ## About Me
 I am a Biostatistics student with hands-on experience in data analysis, survey design, and agricultural research.  
-Skilled in SPSS, R, Jamovi, Excel, Python, and SQL, I am passionate about applying statistics and technology to solve real-world problems, communicate insights clearly, and support evidence-based decision-making.  
+Skilled in SPSS, R, Jamovi, Excel, Python, SAS and SQL, I am passionate about applying statistics and technology to solve real-world problems, communicate insights clearly and support evidence-based decision-making.  
 
-My interests span **AI for social good**, **data analytics**, **agritech**, **fintech innovation**, and **research automation**.
+My interests span **AI for social good**, **data analytics**, **agritech**, **fintech innovation** and **research automation**.
 
----
+
 
 ## Notable Project
 
@@ -30,7 +30,6 @@ Developed **GKash**, a dual-platform fintech app (App + USSD) that gamifies savi
 **Download the App (APK):**  
 👉 [Click here to download GKash.apk](https://github.com/clencyc/GKash/releases/download/v1/app-release.apk)
 
----
 
 ## Skills & Tools
 
@@ -42,7 +41,7 @@ Developed **GKash**, a dual-platform fintech app (App + USSD) that gamifies savi
 | Visualization & Reporting | Power BI · Canva |
 | Interests | AI for social good · Agritech · Fintech innovation · Research automation |
 
----
+
 
 ## GitHub Highlights
 
@@ -59,7 +58,7 @@ Developed **GKash**, a dual-platform fintech app (App + USSD) that gamifies savi
   <img src="https://komarev.com/ghpvc/?username=ykitsama&color=grey&style=flat-square" alt="Profile Views">
 </p>
 
----
+
 
 ## Pinned Projects
 
@@ -69,7 +68,7 @@ Developed **GKash**, a dual-platform fintech app (App + USSD) that gamifies savi
 | [Agricultural Research Analysis](#) | Statistical analysis of bean and banana datasets from KALRO research. |
 | [Survey Dashboard](#) | Interactive visualization tool for survey and experimental data. |
 
----
+
 
 ## Connect With Me
 
@@ -77,11 +76,11 @@ Developed **GKash**, a dual-platform fintech app (App + USSD) that gamifies savi
 - LinkedIn: [linkedin.com/in/ykitsama](https://linkedin.com/in/ykitsama)  
 - GitHub: [github.com/ykitsama](https://github.com/ykitsama)
 
----
+
 
 ## Fun Fact
-I love watching anime and occasionally enjoy cosplay — creativity fuels my curiosity both in and out of tech.  
+I love watching anime and occasionally enjoy cosplay.  
 
----
+
 
 **“Turning data into stories, and ideas into solutions.”**
