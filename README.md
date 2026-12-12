@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="samabanner.png" alt="Samantha Nthambi Mbila" width="100%">
+  <img src="s" alt="Samantha Nthambi Mbila" width="100%">
 </p>
 
 # Samantha Nthambi Mbila
